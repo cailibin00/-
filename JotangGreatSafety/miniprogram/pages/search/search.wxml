@@ -1,0 +1,22 @@
+<van-search value="{{ value }}" placeholder="请输入搜索关键词" bind:change="onChange" bind:search="onSearch" bind:cancel="OnCancel" bind:clear="OnCancel"/>
+
+<view class="out" wx:if="{{listArr.length!=0}}">
+  <view class="list">
+    <view class="row" wx:for="{{listArr}}" wx:key="index">
+      <navigator class="box" url="../info-detail-GE/info-detail-GE?id={{item._id}}&index={{index}}&isSwiper=false">
+        <view class="pic">
+          <image class="img" mode="aspectFill" src="{{item.picurl}}" />
+        </view>
+        <view class="text">
+          <view class="title">{{item.title}}</view>
+        <view class="info">
+          <van-icon name="label-o" /> 分类: {{item.tags}}
+        </view>
+        </view>
+      </navigator>
+    </view>
+  </view>
+</view>
+<view wx:else="" class="search-icon" style="height:calc({{height}}px/1.25);">
+<image src="../../images/search-icon.png" style="width: 400rpx;height: 400rpx;" ></image>
+</view>

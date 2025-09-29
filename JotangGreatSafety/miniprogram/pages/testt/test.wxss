@@ -1,0 +1,34 @@
+/* pages/testt/test.wxss */
+.text1 {
+  margin: 20rpx;
+}
+
+.phoneNum input {
+  margin: 20rpx;
+  padding-left: 10rpx;
+  height: 80rpx;
+  border: 1rpx solid #c3c3c3;
+}
+
+.phoneCode {
+  display: flex;
+  align-items: center;
+}
+
+.phoneCode input {
+  width: 60%;
+  margin: 20rpx;
+  border: 1rpx solid #c3c3c3;
+  padding-left: 10rpx;
+  height: 80rpx;
+}
+
+.phoneCode button {
+  height: 80rpx;
+  vertical-align: middle;
+}
+
+.loadButton button {
+  margin-top: 50rpx;
+  width: 94% !important;
+}

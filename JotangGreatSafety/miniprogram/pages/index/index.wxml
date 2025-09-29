@@ -1,0 +1,43 @@
+<view class="navbar-top">
+  <text style="padding-left: 30rpx;">点击右侧按钮急救-></text>
+  <button type="warn" bindtap="callPolice" class="sos" style="background-color: #EE6363;">SOS</button>
+</view>
+
+<!-- 
+  <swiper autoplay="true" interval="3000" duration="1000" circular="true" 	previous-margin="15px"
+  next-margin="15px" snap-to-edge="true"
+  style="height:calc({{height}}px/1.25);">
+  <swiper-item wx:for="{{dataList}}" wx:key="index">
+    <navigator url="../info-detail-brow/info-detail?id={{item._id}}">
+      <text class="item-title">{{item.title}}</text>
+      <view class="item-content">
+        <rich-text nodes="{{item.preview}}"></rich-text>
+      </view>
+      <view class="item-img">
+        <image src="{{item.picurl}}"></image>
+      </view>
+    </navigator>
+  </swiper-item>
+</swiper> -->
+
+
+<view class='main-info'>
+    <swiper  display-multiple-items='1' circular previous-margin='25px' next-margin='25px' bindchange='change' current='{{current}}'>
+      <block wx:for="{{dataList}}" wx:key='{{index}}'>
+        <swiper-item>
+          <navigator url="../info-detail-brow/info-detail?id={{item._id}}" class="box"  data-index='{{index}}' animation="{{index == current?animationData:animationData2}}" style="height:calc({{height}}px/1.4) ;">
+            <image src='{{item.picurl}}'></image>
+            <view class='content'>
+              <rich-text nodes="{{item.preview}}" style="word-break: break-word;"></rich-text>
+            </view>
+          </navigator>
+        </swiper-item>
+      </block>
+    </swiper>
+</view>
+
+
+
+
+
+    

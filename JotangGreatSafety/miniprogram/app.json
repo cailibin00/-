@@ -1,0 +1,71 @@
+{
+  "pages": [
+    "pages/index/index",
+    "pages/find/find",
+    "pages/game/game",
+    "pages/me/me",
+    "pages/load/load",
+    "pages/pversion/pversion",
+    "pages/advice/advice",
+    "pages/info-detail-brow/info-detail",
+    "pages/prank/prank",
+    "pages/testt/test",
+    "pages/info-detail-related/info-detail-related",
+    "pages/pcollection/pcollection",
+    "pages/info-detail-GE/info-detail-GE",
+    "pages/search/search",
+    "pages/donate/donate",
+    "pages/SOS/sos",
+    "pages/info-detail-SOS/info-detail-SOS"
+  ],
+  "window": {
+    "backgroundColor": "#F6F6F6",
+    "backgroundTextStyle": "light",
+    "navigationBarBackgroundColor": "#F6F6F6",
+    "navigationBarTitleText": "Jotang save",
+    "navigationBarTextStyle": "black"
+  },
+  "tabBar": {
+    "list": [
+      {
+        "pagePath": "pages/index/index",
+        "text": "",
+        "iconPath": "./images/home.png",
+        "selectedIconPath": "./images/home_active.png"
+      },
+      {
+        "pagePath": "pages/find/find",
+        "text": "",
+        "iconPath": "./images/book.png",
+        "selectedIconPath": "./images/book_active.png"
+      },
+      {
+        "pagePath": "pages/game/game",
+        "text": "",
+        "iconPath": "./images/related.png",
+        "selectedIconPath": "./images/related_active.png"
+      },
+      {
+        "pagePath": "pages/me/me",
+        "text": "",
+        "iconPath": "./images/me.png",
+        "selectedIconPath": "./images/me_active.png"
+      }
+    ]
+  },
+  "sitemapLocation": "sitemap.json",
+  "usingComponents": {
+    "van-button": "@vant/weapp/button/index",
+    "van-action-sheet": "@vant/weapp/action-sheet/index",
+    "van-icon": "@vant/weapp/icon/index",
+    "van-loading": "@vant/weapp/loading/index",
+    "van-skeleton": "@vant/weapp/skeleton/index",
+    "van-area": "@vant/weapp/area/index",
+    "van-popup": "@vant/weapp/popup/index",
+    "van-cell": "@vant/weapp/cell/index",
+    "van-cell-group": "@vant/weapp/cell-group/index",
+    "van-tab": "@vant/weapp/tab/index",
+    "van-tabs": "@vant/weapp/tabs/index",
+    "van-search": "@vant/weapp/search/index"
+  }
+}

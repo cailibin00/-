@@ -1,0 +1,32 @@
+
+.module{
+  background-color: white;
+  align-items: center;
+  height: 60rpx;
+  border-radius: 20rpx;
+  padding-top: 30rpx;
+  padding-bottom: 30rpx;
+  margin-top: 30rpx;
+  margin-bottom: 50rpx;
+  margin-left: 100rpx;
+  margin-right: 100rpx;
+  border: 1rpx solid #f1f1f1;
+  display: flex;
+  justify-content: center;
+  box-shadow: #DCDCDC 1px 1px 3px 1px;
+}
+.item-list{
+  display: block;
+  margin-top: 30rpx;
+}
+.item-list image{
+  height: 40rpx;
+  width: 40rpx;
+  margin-right: 15rpx;
+  margin-top: 5rpx;
+}
+.call120{
+  margin-top: 130px;
+  background-color: red;
+  color: white;
+}

@@ -1,0 +1,112 @@
+.sos {
+  margin-right: 60rpx;
+  width: 60px;
+  height: 35px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.navbar-top {
+  position: sticky;
+  top: 10rpx;
+  display: flex;
+  height: 80rpx;
+  box-shadow: #DCDCDC 3px 3px 10px 1px;
+  align-items: center;
+  background-color: blanchedalmond;
+}
+
+.navbar-top text {
+  color: black;
+  margin-left: 50rpx;
+  font-weight: 700;
+}
+
+.navbar-top button {
+  font-weight: 700;
+  margin-right: 30rpx;
+}
+
+/* swiper{
+  width: 100%;
+ margin-top:70rpx;
+ border-radius: 15rpx;
+}
+
+swiper-item{
+  height: 100%;
+  width: 90%;
+  border-radius: 15rpx;
+  border: 3rpx solid black;
+  box-shadow: #DCDCDC 2px 2px 3px 2px;
+  background-color: white;
+  margin: auto;
+}
+
+.item-title {
+  display: block;
+  text-align: center;
+  margin-top: 40rpx;
+  font-weight: 700;
+  margin-bottom: 40rpx;
+}
+
+.item-content text {
+  display: block;
+  text-align: center;
+  margin-top: 30rpx;
+  margin-left: 30rpx;
+  margin-right: 30rpx;
+  font-weight: 600;
+}
+
+.item-img {
+  margin-top: 30rpx;
+  display: flex;
+  justify-content: center;
+}
+
+.item-img image {
+  box-shadow: 5rpx 5rpx 5rpx 5rpx gray;
+  border-radius: 10px;
+  overflow: hidden;
+  height: 350rpx;
+  width: 300rpx;
+} */
+
+.main-info{
+  width: 100%;
+  height:100vh;
+  box-sizing: border-box;
+}
+swiper{
+  background-color: #f6f6f6;
+  height: 100%;
+}
+.content{
+  font-size: 16px;
+  color: #333;
+  padding: 20rpx 40rpx;
+}
+swiper-item{
+  text-align: center;
+  border-radius: 3px;
+}
+swiper-item image{
+  width: 100%;
+  height: 70%;
+  border-radius: 3px;
+}
+.box{
+  width: 95%;
+  border-radius: 3px;
+  display: inline-block;
+  margin-top: 30px;
+  box-sizing: border-box;
+  box-shadow: #DCDCDC 2px 2px 3px 2px;
+  position:relative;
+  top:21%;
+  background-color: white;
+  transform:translateY(-25%);
+}

@@ -1,0 +1,16 @@
+.main-info{
+  margin: auto;
+  margin-top: 20rpx;
+  min-height: 1000rpx;
+  width: 700rpx;
+  border: 1rpx solid #696969;
+  border-radius: 10rpx;
+  box-shadow: #DCDCDC 2px 2px 3px 2px;
+  margin-bottom: 30px;
+  padding: 2rpx;
+  padding-bottom: 30rpx;
+}
+.recommend .icon{ font-size: 66rpx;}
+.active{ color:#eec91b;}
+
+

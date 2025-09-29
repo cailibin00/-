@@ -1,0 +1,35 @@
+<wxs module="public" src="../../wxs/public.wxs"></wxs>
+
+<view class="detail">
+  <van-skeleton  title row="6" loading="{{loading}}">
+    <view wx:if="{{detail.vedio}}">
+    <video src="{{detail.vedio}}" style="width: 100%;"></video>
+    </view>
+    <view class="title" wx:if="{{detail.title}}">{{detail.title}}</view>
+    <view class="content">
+    <rich-text nodes="{{detail.content}}"></rich-text>
+    </view>  
+    <view class="info">
+      <view class="row">来源：{{detail.author}}</view> 
+      <view class="row">发布时间：{{public.getTime(detail._createTime,1)}}</view> 
+      <view class="row" wx:if="{{detail.hits}}">阅读量：{{detail.hits}}次</view> 
+    </view>
+    <view class="recommend {{detail.onlike?'active':''}}" bindtap="clickLike">
+      <view class="icon"><van-icon name="good-job" /></view>
+      <view class="num">{{detail.zanSize}}</view>
+    </view>
+
+    <view class="userinfo" wx:if="{{detail.userArr.length}}">
+      <view class="text">- 赞过的用户 -</view>
+      <view class="picgroup">
+        <image wx:for="{{detail.userArr}}" wx:key="index" src="{{item.avatarUrl}}" mode="aspectFill"></image>
+      </view>    
+    </view>
+
+  </van-skeleton>
+
+</view>
+
+
+
+

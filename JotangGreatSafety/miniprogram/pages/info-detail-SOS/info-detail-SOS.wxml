@@ -1,0 +1,12 @@
+<wxs module="public" src="../../wxs/public.wxs"></wxs>
+
+<view class="detail">
+  <van-skeleton  title row="6" loading="{{loading}}">
+    <view wx:if="{{dataInfo.vedio}}">
+    <video src="{{dataInfo.vedio}}" style="width: 100%;"></video>
+    </view>
+    <view class="content">
+    <rich-text nodes="{{dataInfo.content}}"></rich-text>
+    </view>  
+</van-skeleton>
+</view>

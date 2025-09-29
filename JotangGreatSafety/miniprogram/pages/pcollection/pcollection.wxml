@@ -1,0 +1,57 @@
+<van-tabs active="{{ active }}" bind:change="onChangeTab" sticky animated swipeable class="tab">
+  <van-tab title="知识小贴士">
+
+  <view wx:if="{{!isEmpty}}" class="main-content">
+  <view class="content-left">
+    <view wx:for="{{listArrL}}" wx:key="index" class="container" style="height:510rpx">
+      <navigator url="../info-detail-brow/info-detail?id={{item._id}}">
+        <image src="{{item.picurl}}"></image>
+        <text class="preview">{{item.title}}</text>
+      </navigator>
+    </view>
+  </view>
+  <view class="content-right">
+    <view wx:for="{{listArrR}}" wx:key="index" class="container">
+      <navigator url="../info-detail-brow/info-detail?id={{item._id}}">
+        <image src="{{item.picurl}}"></image>
+        <text class="preview">{{item.title}}</text>
+      </navigator>
+    </view>
+  </view>
+</view>
+<view wx:if="{{isEmpty}}" class="empty" style="height:calc({{height}}px/1.25);">
+<image src="../../images/empty.png" style="width: 400rpx;height: 400rpx;" ></image>
+<text class="empty-text">空 空 如 也</text>
+</view>
+<!-- <view class="loading">
+  <van-loading size="24px" type="{{loading ? 'spinner' : 'none'}}">
+    <view wx:if="{{loading}}"> 加载中...</view>
+    <view wx:else=""> 没有更多了~</view>
+  </van-loading>
+</view> -->
+</van-tab>
+  <van-tab title="安全通识">
+    <view wx:if="{{!isEmpty}}" class="main-content">
+  <view class="content-left">
+    <view wx:for="{{listArrL}}" wx:key="index" class="container"  style="height:510rpx">
+      <navigator url="../info-detail-GE/info-detail-GE?id={{item._id}}">
+        <image src="{{item.picurl}}"></image>
+        <text class="preview">{{item.title}}</text>
+      </navigator>
+    </view>
+  </view>
+  <view class="content-right">
+    <view wx:for="{{listArrR}}" wx:key="index" class="container">
+      <navigator url="../info-detail-GE/info-detail-GE?id={{item._id}}">
+        <image src="{{item.picurl}}"></image>
+        <text class="preview">{{item.title}}</text>
+      </navigator>
+    </view>
+  </view>
+</view>
+<view wx:if="{{isEmpty}}" class="empty" style="height:calc({{height}}px/1.25);">
+<image src="../../images/empty.png" style="width: 400rpx;height: 400rpx;" ></image>
+<text class="empty-text">空 空 如 也</text>
+</view>
+</van-tab>
+</van-tabs>

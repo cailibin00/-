@@ -1,0 +1,43 @@
+
+<view class="user">
+  <!-- <button wx:if="{{isShowInfo}}" open-type="getUserInfo" bindgetuserinfo="getUserInfo"> 点击授权 </button>-->
+  <!--<view class="user-info" wx:else>
+    <open-data type="userAvatarUrl" class="user-avatar"></open-data>
+    <open-data type="userNickName" class="user-name"></open-data>
+     <view class="integral">积分</view> 
+  </view> -->
+  <view  wx:if="{{!loginOk}}">
+    <button type="primary" class="login-btn" bindtap="load">点击登录</button>
+  </view>
+  <view wx:else>
+    <view class="user-info">
+      <!-- <view class="app-name"><text style="margin-top: 7px;">焦糖安全屋</text></view> -->
+      <view class="user-info-detail">
+        <view class="user-avatar"><image src="{{avatarUrl}}"></image></view>
+        <text class="clickload user-name">{{nickName}}\n\n积分:{{integral}}</text>
+      </view>
+    </view>
+  </view>
+</view>
+<view class="item-list">
+<view class="module" bindtap="pcollection">
+  <image src="../../images/collection.png"></image>
+<text>我的收藏</text>
+</view>
+<view class="module" bindtap="prank">
+  <image src="../../images/rank.png"></image>
+<text>我的排名</text>
+</view>
+<view class="module" bindtap="padvice">
+<image src="../../images/advice.png"></image>
+<text>意见反馈</text>
+</view>
+<view class="module" bindtap="pdonate">
+<image src="../../images/donate.png"></image>
+<text>支持公益</text>
+</view>
+<view class="module" bindtap="pversion">
+<image src="../../images/version.png"></image>
+<text>开发信息</text>
+</view>
+</view>

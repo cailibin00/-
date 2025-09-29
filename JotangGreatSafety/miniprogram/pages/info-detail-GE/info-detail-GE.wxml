@@ -1,0 +1,18 @@
+<wxs module="public" src="../../wxs/public.wxs"></wxs>
+
+<view class="detail">
+  <van-skeleton  title row="6" loading="{{loading}}">
+    <view wx:if="{{dataInfo.vedio}}">
+    <video src="{{dataInfo.vedio}}" style="width: 100%;"></video>
+    </view>
+    <view class="title">{{dataInfo.title}}</view>
+    <view class="content">
+    <rich-text nodes="{{dataInfo.content}}"></rich-text>
+    </view>  
+  </van-skeleton>
+
+  <view class="recommend" bindtap="clickCollection" style="display: flex; justify-content: flex-end; margin-right: 15px; ">
+      <view wx:if="{{isCollection}}" class="icon active"><van-icon name="star" /></view>
+      <view wx:else="" class="icon"><van-icon name="star-o" /></view>
+    </view>
+</view>

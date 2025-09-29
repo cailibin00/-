@@ -1,0 +1,15 @@
+<!-- 手机号码 -->
+<text class="text1">手机号码</text>
+<view class="phoneNum">
+  <input type="text" placeholder="请输入手机号码" bindinput="getPhoneNumber"></input>
+</view>
+<!-- 验证码 -->
+<text class="text1">验证码</text>
+<view class="phoneCode">
+  <input type="text" placeholder="请输入验证码" bindinput="getPhoneCode"></input>
+  <button type="primary" size="mini" bindtap="sendPhoneCode">发送验证码</button>
+</view>
+<!-- 登录 -->
+<view class="loadButton">
+  <button type="primary" bindtap="loadByPhone">登录</button>
+</view>

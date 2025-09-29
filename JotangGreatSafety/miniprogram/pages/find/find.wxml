@@ -1,0 +1,36 @@
+<view class="nav">
+  <text class="navtext" style="font-weight: 800;">{{Classification}}</text>
+  <view class="item view1">
+  <van-icon name="wap-nav" size="50rpx" bind:click="showClassification"/>
+  </view>
+  <view class="item view2" bindtap="search">
+    <image src="../../images/search.png" style="height: 65rpx;width: 65rpx;"></image>
+  </view>
+</view>
+
+<view class="main-content">
+  <view class="content-left">
+    <view wx:for="{{listArrL}}" wx:key="index" class="container">
+      <navigator url="../info-detail-GE/info-detail-GE?id={{item._id}}">
+        <image src="{{item.picurl}}"></image>
+        <text class="preview">{{item.title}}</text>
+      </navigator>
+    </view>
+  </view>
+  <view class="content-right">
+    <view wx:for="{{listArrR}}" wx:key="index" class="container" style="height:510rpx">
+      <navigator url="../info-detail-GE/info-detail-GE?id={{item._id}}">
+        <image src="{{item.picurl}}"></image>
+        <text class="preview">{{item.title}}</text>
+      </navigator>
+    </view>
+  </view>
+</view>
+<view class="loading">
+  <van-loading size="24px" type="{{loading ? 'spinner' : 'none'}}">
+    <view wx:if="{{loading}}"> 加载中...</view>
+    <view wx:else=""> 没有更多了~</view>
+  </van-loading>
+</view>
+
+<van-action-sheet show="{{ show }}" actions="{{ actions }}" bind:close="onSheetClose" bind:select="onSheetSelect" />

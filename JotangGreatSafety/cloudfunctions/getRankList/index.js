@@ -1,0 +1,26 @@
+// 云函数入口文件
+const cloud = require('wx-server-sdk')
+
+cloud.init({
+  env: "cloud1-3g1un93xc9a64da2"
+})
+
+const db = cloud.database();
+const _ = db.command;
+
+// 云函数入口函数
+exports.main = async (event, context) => {
+  let openid = cloud.getWXContext().OPENID; //获取用户的openid
+
+  let res = await db.collection("user")
+  .orderBy("integral","desc")
+  .field({
+    avatarUrl:true,
+    nickName:true,
+    integral:true
+  })
+  .limit(30)
+  .get();
+  
+  return res;
+}

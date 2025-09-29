@@ -1,0 +1,1 @@
+"E:\微信小程序\微信web开发者工具\cli.bat" cloud functions deploy --e cloud1-3g1un93xc9a64da2 --n quickstartFunctions --r --project "E:\安全妙妙屋" --report_first --report

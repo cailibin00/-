@@ -1,0 +1,77 @@
+.main {
+  display: block;
+  justify-content: center;
+}
+
+.main-info {
+  margin: auto;
+  margin-top: 70rpx;
+  height: 750rpx;
+  width: 650rpx;
+  border: 1rpx solid while;
+  border-radius: 30rpx;
+  box-shadow: darkgray 1px 1px 1px 1px;
+  background-color: #fee301;
+}
+
+.main-info .img{
+  padding: 60rpx;
+  display: flex;
+  justify-content: center;
+}
+
+.main-info image{
+  margin: auto;
+  height: 250rpx;
+  width: 250rpx;
+}
+
+.main-info text {
+  display: block;
+  text-align: center;
+  margin-left: 30rpx;
+  margin-right: 30rpx;
+  font-weight: 700;
+  font-size: x-large;
+  line-height:40px;
+}
+
+.main button {
+  height: 100rpx;
+  border-radius: 30px;
+  margin-left: 170rpx;
+  margin-right: 170rpx;
+  color: white;
+  font-weight: 600;
+  background-color: black;
+  margin-top: 160rpx;
+}
+
+.scroll--view{
+  padding-top: 40rpx;
+}
+
+.scroll-view-item{
+  font-weight: 650;
+  height: 130rpx;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  border-bottom: 1rpx solid black;
+}
+
+.scroll-content{
+  display: flex;
+  height: 100%;
+  align-items: center;
+  margin-right: 8px;
+  margin-left: 8px;
+}
+
+.name{
+  margin-right: 8px;
+  width: 50%;
+overflow: hidden;
+text-overflow: ellipsis;
+white-space: nowrap;
+}

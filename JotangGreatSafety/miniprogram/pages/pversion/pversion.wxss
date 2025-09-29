@@ -1,0 +1,38 @@
+
+.logo{
+  display: block;
+  justify-content: center;
+}
+.logo image{
+  margin-left: 230rpx;
+  border-radius: 30px;
+  margin-top: 150rpx;
+  width: 300rpx;
+  height: 300rpx;
+}
+.text01{
+  font-size: 50rpx;
+  font-weight: 800;
+  margin-top: 30px;
+  display: block;
+  text-align: center;
+}
+.text02{
+  font-size: 50rpx;
+  font-weight: 800;
+  margin-top: 10px;
+  display: block;
+  text-align: center;
+}
+.text03{
+  font-size: 35rpx;
+  margin-top: 200rpx;
+  display: block;
+  text-align: center;
+}
+.text04{
+  font-size: 35rpx;
+  margin-top: 12rpx;
+  display: block;
+  text-align: center;
+}

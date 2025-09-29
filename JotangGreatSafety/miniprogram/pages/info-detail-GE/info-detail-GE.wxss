@@ -1,0 +1,6 @@
+.detail{ padding:50rpx 30rpx}
+.detail .title{ font-size: 50rpx; line-height: 1.6em; padding-bottom:50rpx;}
+.detail .content{ font-size: 36rpx; color:#333; line-height: 1.8em; text-align: justify; padding-bottom:30rpx;}
+.recommend .icon{ font-size: 66rpx;}
+.active{ color:#eec91b;}
+

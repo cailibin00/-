@@ -1,0 +1,15 @@
+<view class="logo">
+<image src="../../images/advice-message.png"></image>
+<button type="default"  open-type="feedback">意见反馈</button>
+<button type="default"  open-type="contact" style="margin-top: 100rpx;">联系客服</button>
+</view>
+
+
+
+
+
+
+
+
+
+

@@ -1,0 +1,11 @@
+<view class="main-info">
+  <view wx:if="{{dataInfo.vedio}}">
+    <video src="{{dataInfo.vedio}}" style="width: 100%;"></video>
+    </view>
+    <rich-text nodes="{{dataInfo.content}}"></rich-text>
+    <view class="recommend" bindtap="clickCollection" style="display: flex; justify-content: flex-end; margin-right: 15px; ">
+      <view wx:if="{{isCollection}}" class="icon active"><van-icon name="star" /></view>
+      <view wx:else="" class="icon"><van-icon name="star-o" /></view>
+    </view>
+</view>
+

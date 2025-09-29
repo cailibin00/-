@@ -1,0 +1,4 @@
+<view class="loadType">
+ <view class="logo-cover"><image class="logo" src="../../images/wechat-logo.png"></image></view>
+  <button type="primary" bindtap="loadByWechat">微信授权登录</button>
+</view>

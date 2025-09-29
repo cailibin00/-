@@ -1,0 +1,10 @@
+
+<view class="item-list">
+<view class="module call120" bindtap="call120">紧急拨打120</view>
+<view wx:for="{{listSOS}}" wx:key="index">
+      <navigator class="module" url="../info-detail-SOS/info-detail-SOS?id={{item._id}}">
+        <image src="{{item.picurl}}"></image>
+        <text >{{item.title}}</text>
+      </navigator>
+    </view>
+</view>
